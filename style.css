@@ -1,0 +1,213 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Fullscreen Banner */
+header.main-banner {
+  background: url('grocery_img.png') no-repeat center center/cover;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+/* Overlay on banner */
+header .overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 30px;
+  gap: 20px;
+  background-color: transparent;
+}
+
+/* Title text */
+header h1 {
+  font-size: 2rem;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4); /* Optional for readability */
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* Search box */
+.search-box {
+  padding: 10px 16px;
+  width: 200px;
+  font-size: 14px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  background-color: white;
+}
+
+/* Welcome Section */
+.welcome {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.welcome h2 {
+  font-size: 2rem;
+  color: #2e8b57;
+  margin-bottom: 10px;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  background-color: #e9fbe9;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card img {
+  width: 100%;
+  height: auto;
+}
+
+.category-card h3 {
+  padding: 15px;
+  color: #28a745;
+}
+
+/* Info Section */
+.info-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.info-img img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.info-img {
+  flex: 1;
+  padding: 20px;
+}
+
+.info-text {
+  flex: 1;
+  padding: 20px;
+}
+
+.info-text h2 {
+  color: #2e8b57;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #28a745;
+  color: white;
+  font-size: 14px;
+}
+.infrastructure {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #f2f2f2;
+}
+
+.infra-content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.infra-content img {
+  width: 450px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.infra-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.infra-text h2 {
+  margin-bottom: 10px;
+  color: #2e8b57;
+  font-size: 2rem;
+}
+
+
+.booking-form {
+  background: #fff7f0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.form-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px;
+  background-color: #0a915a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
